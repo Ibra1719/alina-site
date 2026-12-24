@@ -22,7 +22,6 @@ h1 {
 p, .caption {
   font-family: Verdana, sans-serif;
   font-size: 14pt;
-  text-align: left;
 }
 a {
   font-family: Arial, sans-serif;
@@ -66,12 +65,12 @@ img {
 .photo-left {
   float: left;
   width: 42%;
-  margin: 6px 16px 10px 0;
+  margin: 4px 20px 12px 0;
 }
 .photo-right {
   float: right;
-  width: 46%;
-  margin: 6px 0 10px 16px;
+  max-width: 38%;
+  margin: 4px 0 12px 20px;
 }
 .justify { text-align: justify; }
 .left { text-align: left; }
@@ -100,10 +99,8 @@ img {
   .photo img, .photo-left, .photo-right {
     float: none;
     display: block;
-    width: 100%;
+    width: auto;
     max-width: 100%;
-    margin: 8px 0 14px;
+    margin: 8px auto 14px;
   }
-  .photo-left { margin-right: auto; }
-  .photo-right { margin-left: auto; }
 }
